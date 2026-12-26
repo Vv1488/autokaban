@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://autokaban.store/sitemap.xml
+Sitemap: https://www.autokaban.store/sitemap.xml
