@@ -43,7 +43,7 @@
       "USB, AUX, SD-карта",
       "Пульт ДУ в комплекті"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -91,7 +91,7 @@
       "USB, SD-карта, AUX — кілька способів слухати музику",
       "Пульт ДУ в комплекті"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -115,7 +115,7 @@
       "Зарядка телефону через USB",
       "Пульт ДУ на 10 кнопок в комплекті"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -139,7 +139,7 @@
       "USB, SD-карта — музика з будь-якого носія",
       "FM-діапазон 87.5–108 МГц"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": true
   },
@@ -163,7 +163,7 @@
       "Слот для microSD до 32 ГБ",
       "Підтримка MP3 та WMA"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -187,7 +187,7 @@
       "LED-дисплей з індикацією напруги акумулятора",
       "USB-флешка до 32 ГБ"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -211,7 +211,7 @@
       "Пульт ДУ в комплекті",
       "Живлення 10–24V — для будь-якого авто"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -235,7 +235,7 @@
       "LCD-дисплей з номером частоти",
       "Вбудований мікрофон"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -259,7 +259,7 @@
       "Пульт ДУ в комплекті",
       "Живлення 12–24V — для легкових та вантажних авто"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": true
   },
@@ -283,7 +283,7 @@
       "microSD + USB — музика з будь-якого носія",
       "Пульт ДУ в комплекті"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -379,7 +379,7 @@
       "3\" LCD-екран для перегляду",
       "Кріплення на присоску + microSD до 32 ГБ"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": true
   },
@@ -475,7 +475,7 @@
       "Продуктивність 20 л/хв",
       "Вбудований LED-ліхтарик"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": true
   },
@@ -495,7 +495,7 @@
       "Компактний 160×80×56 мм, 560 г",
       "Удароміцний ABS-пластик"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": true
   },
@@ -555,7 +555,7 @@
       "Кабель 2.3м + шланг 2.5м",
       "Сумка для зберігання в комплекті"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": true
   },
@@ -695,7 +695,7 @@
       "Компактна 145×150×60 мм, 350 г",
       "Без монтажу — вставив і працює"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -911,7 +911,7 @@
       "Розмір 28×15×8 см",
       "Універсальне кріплення з фастексом"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -1343,7 +1343,7 @@
       "Для авто та дому",
       "Потужне всмоктування"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -1391,7 +1391,7 @@
       "Ергономічний дизайн",
       "Для сухого та вологого прибирання"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -1743,7 +1743,7 @@
       "Для легкових авто, позашляховиків, мікроавтобусів",
       "Компактна валіза для зберігання в багажнику"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
@@ -1767,7 +1767,7 @@
       "Квадрат 1/2\", обертання ліворуч/праворуч",
       "Кейс + 4 головки (17, 19, 21, 22 мм) у комплекті"
     ],
-    "inStock": true,
+    "inStock": false,
     "isNew": false,
     "isHit": false
   },
