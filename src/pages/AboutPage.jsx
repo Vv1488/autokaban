@@ -75,7 +75,7 @@ export default function AboutPage() {
             <p style={styles.text}>
               Маєте питання щодо товару, доставки або повернення? Зв'яжіться з нами
               зручним способом — через <a href="https://t.me/autokaban" target="_blank" rel="noopener noreferrer" style={styles.orangeLink}>Telegram</a>,
-              {" "}по <a href="tel:+380980630594" style={styles.orangeLink}>телефону</a> або
+              {" "}по <a href="tel:+380935571036" style={styles.orangeLink}>телефону</a> або
               {" "}<a href="/contacts" style={styles.orangeLink}>через форму на сайті</a>.
             </p>
           </div>

@@ -126,8 +126,8 @@ export default function TermsPage() {
               </li>
               <li>
                 Телефон:{" "}
-                <a href="tel:+380980630594" style={styles.link}>
-                  +38 (098) 063-05-94
+                <a href="tel:+380935571036" style={styles.link}>
+                  +38 (093) 557-10-36
                 </a>
               </li>
               <li>

@@ -81,8 +81,8 @@ ${form.message.trim()}
 
             <div style={styles.infoBlock}>
               <h3>📞 Телефон</h3>
-              <a href="tel:+380980630594" style={styles.link}>
-                +38 (098) 063-05-94
+              <a href="tel:+380935571036" style={styles.link}>
+                +38 (093) 557-10-36
               </a>
             </div>
 

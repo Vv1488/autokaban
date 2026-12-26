@@ -31,7 +31,7 @@ export default function Footer() {
         <div style={styles.col}>
           <h4 style={styles.colTitle}>Контакти</h4>
           <a href="https://t.me/autokaban" style={styles.footerLink}>Telegram</a>
-          <a href="tel:+380980630594" style={styles.footerLink}>+38 (098) 063-05-94</a>
+          <a href="tel:+380935571036" style={styles.footerLink}>+38 (093) 557-10-36</a>
           <a href="mailto:autokaban.store@gmail.com" style={styles.footerLink}>autokaban.store@gmail.com</a>
         </div>
 
@@ -47,7 +47,7 @@ export default function Footer() {
       <div style={styles.bottom}>
         <p>&copy; {new Date().getFullYear()} AutoKaban. Усі права захищені.</p>
         <p style={styles.bottomInfo}>
-          Інтернет-магазин автотоварів · Доставка Новою Поштою по всій Україні · +38 (098) 063-05-94
+          Інтернет-магазин автотоварів · Доставка Новою Поштою по всій Україні · +38 (093) 557-10-36
         </p>
       </div>
     </footer>

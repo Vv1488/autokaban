@@ -53,8 +53,8 @@ export default function ReturnPolicyPage() {
                   Telegram
                 </a>{" "}
                 або за телефоном{" "}
-                <a href="tel:+380980630594" style={styles.link}>
-                  +38 (098) 063-05-94
+                <a href="tel:+380935571036" style={styles.link}>
+                  +38 (093) 557-10-36
                 </a>
               </li>
               <li>Повідомте номер замовлення та причину повернення</li>
