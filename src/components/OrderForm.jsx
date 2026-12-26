@@ -1,7 +1,5 @@
 import { useState, useRef } from "react";
 
-const BOT_TOKEN = "8997330539:AAEYlHL8hq9kqY20pDBrgcMqEH4tshtWvPo";
-const CHAT_ID = "7541394049";
 const NP_API = "https://api.novaposhta.ua/v2.0/json/";
 const NP_KEY = "d23de792fea9e5082f03a7a4fa8ab393";
 
@@ -142,17 +140,11 @@ ${itemsText}
 `;
 
     try {
-      const res = await fetch(
-        `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            chat_id: CHAT_ID,
-            text: orderText,
-          }),
-        }
-      );
+      const res = await fetch("/api/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text: orderText }),
+      });
 
       if (res.ok) {
         setStatus("sent");

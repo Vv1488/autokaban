@@ -1,8 +1,6 @@
 import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 
-const BOT_TOKEN = "8997330539:AAEYlHL8hq9kqY20pDBrgcMqEH4tshtWvPo";
-const CHAT_ID = "7541394049";
 
 const isValidName = (v) => /^[А-ЯЄІЇҐа-яєіїґA-Za-z'\s-]{2,}$/.test(v.trim());
 const isValidPhone = (v) => {
@@ -39,14 +37,11 @@ ${form.message.trim()}
 `;
 
     try {
-      const res = await fetch(
-        `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ chat_id: CHAT_ID, text }),
-        }
-      );
+      const res = await fetch("/api/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+      });
       if (res.ok) {
         setStatus("sent");
         setForm({ name: "", phone: "", message: "" });
